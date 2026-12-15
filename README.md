@@ -71,7 +71,7 @@ Friends need **only a browser**.
 ## Installation
 
 ```bash
-git clone https://github.com/22f2000145/dropzone.git ~/dropzone
+git clone https://github.com/Atulpandey1226/dropzone.git ~/dropzone
 chmod +x ~/dropzone/start.sh ~/dropzone/dropzone.py
 
 # make the `dropzone` command available everywhere
@@ -104,7 +104,7 @@ Output:
   Click 'Links' on the page for QR codes. Ctrl+C to stop.
 
   Internet: https://brave-otter-example.trycloudflare.com
-  Permanent link: https://22f2000145.github.io/dropzone/  (give this to friends)
+  Permanent link: https://atul1226.in/dropzone/  (give this to friends)
 ```
 
 Send the **permanent link** and the **PIN** to your friend once. They bookmark it — done.
