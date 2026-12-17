@@ -104,7 +104,7 @@ Output:
   Click 'Links' on the page for QR codes. Ctrl+C to stop.
 
   Internet: https://brave-otter-example.trycloudflare.com
-  Permanent link: https://atul1226.in/dropzone/  (give this to friends)
+  Permanent link: https://atulpandey1226.github.io/dropzone/  (give this to friends)
 ```
 
 Send the **permanent link** and the **PIN** to your friend once. They bookmark it — done.
